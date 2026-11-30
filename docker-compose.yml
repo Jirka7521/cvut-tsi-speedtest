@@ -1,0 +1,79 @@
+# CVUT TSI speed-test logger: nettest.cz every 2 h at :55 + UniFi context + web UI + Excel export.
+#
+# First time:   ./scripts/setup.sh            (data dir, .env, Docker network on VLAN 133)
+# Start/update: docker compose up -d --build
+# Website:      http://192.168.133.2/
+# Logs:         docker logs -f tsi-speedtest
+#
+# Conventions follow serverStatusPage/docker-compose.app.yml (hardening, logging, autoheal).
+name: cvut-tsi-speedtest
+
+services:
+  speedtest:
+    build:
+      context: ./app
+      target: runtime
+      args:
+        APP_UID: ${APP_UID:-1000}
+        APP_GID: ${APP_GID:-1003}
+        APP_VERSION: ${APP_VERSION:-1.0.0}
+    image: tsi-speedtest:latest
+    container_name: tsi-speedtest
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+      UNIFI_API_KEY_FILE: /run/secrets/unifi_api_key
+    networks:
+      speedTest:
+        ipv4_address: ${SPEEDTEST_IP:?set SPEEDTEST_IP in .env}
+    # A macvlan container does not inherit the host resolver.
+    dns:
+      - ${SPEEDTEST_DNS:-192.168.133.1}
+      - 1.1.1.1
+    volumes:
+      - type: bind
+        source: ${DATA_DIR_HOST:-./data}
+        target: /data
+        bind:
+          create_host_path: false   # a missing SSD must fail the start, not create an empty dir
+    secrets:
+      - unifi_api_key
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    shm_size: 256m                  # Chromium uses /dev/shm
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: 0   # non-root user binds :80
+    # No CPU limit on purpose: it would cap the measured speed.
+    deploy:
+      resources:
+        limits:
+          memory: ${SPEEDTEST_MEM_LIMIT:-1536m}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+    labels:
+      autoheal: "true"
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+networks:
+  speedTest:
+    external: true
+    name: speedTest
+
+secrets:
+  unifi_api_key:
+    file: ./secrets/unifi_api_key

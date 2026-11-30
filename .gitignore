@@ -1,0 +1,21 @@
+# Local configuration and secrets (never commit)
+.env
+secrets/*
+!secrets/README.md
+
+# Measurement data, raw captures and browser state (private network data)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

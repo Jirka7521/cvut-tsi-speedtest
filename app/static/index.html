@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internet connection log</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="titles">
+    <h1>Internet connection log</h1>
+    <p class="sub">nettest.cz (ČTÚ) · every 2 h at :55</p>
+  </div>
+  <div class="controls">
+    <div class="status">
+      <span id="status-pill" class="pill">Loading…</span>
+      <span id="unifi-pill" class="small muted"></span>
+    </div>
+    <div class="buttons">
+      <button id="run-btn" type="button" class="primary" disabled>Run test now</button>
+      <a class="btn" href="/export.xlsx" download>Download Excel</a>
+      <a class="btn" href="/export.json" download>Download JSON</a>
+    </div>
+    <div id="run-msg" class="small muted" role="status"></div>
+  </div>
+</header>
+
+<div id="error-bar" class="error-bar" hidden role="alert"></div>
+
+<main>
+  <section id="kpis" class="kpis" aria-label="Key figures"></section>
+
+  <section id="empty" class="card empty" hidden></section>
+
+  <p id="limit-note" class="caption limit-note" hidden></p>
+
+  <section class="card">
+    <h2>Download &amp; upload over time</h2>
+    <div id="chart-speed" class="chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>RTT over time</h2>
+    <div id="chart-rtt" class="chart chart-sm"></div>
+  </section>
+
+  <section class="card">
+    <h2>Rest of network during tests</h2>
+    <p class="caption">Traffic of other devices measured by UniFi; baseline = 60 s before the test. The dotted line is the other-traffic limit from Settings.</p>
+    <div id="chart-net" class="chart"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Daily distribution (box plots)</h2>
+      <div class="tabs" role="tablist" id="box-tabs">
+        <button type="button" role="tab" data-metric="download" aria-selected="true">Download</button>
+        <button type="button" role="tab" data-metric="upload" aria-selected="false">Upload</button>
+        <button type="button" role="tab" data-metric="ping" aria-selected="false">RTT</button>
+      </div>
+    </div>
+    <div id="chart-box" class="chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>All tests</h2>
+    <div class="table-wrap">
+      <table id="tests">
+        <thead>
+          <tr>
+            <th>Date</th><th>Slot / time</th><th>Type</th><th>Status</th>
+            <th class="num">Download<br><span class="unit">Mb/s</span></th>
+            <th class="num">Upload<br><span class="unit">Mb/s</span></th>
+            <th class="num">RTT<br><span class="unit">ms</span></th>
+            <th class="num">Jitter<br><span class="unit">ms</span></th>
+            <th class="num">Other before<br><span class="unit">dw / up Mb/s</span></th>
+            <th class="num">Other during<br><span class="unit">dw / up Mb/s</span></th>
+            <th class="num">Clients</th>
+            <th class="num">CPU max<br><span class="unit">core %</span></th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody id="tests-body"></tbody>
+      </table>
+    </div>
+    <div class="more"><button type="button" id="more-btn" hidden>Show more</button></div>
+  </section>
+
+  <section class="card">
+    <details id="settings">
+      <summary><h2 class="inline">Settings</h2></summary>
+      <p class="caption">Used for the Excel header and the evaluation.</p>
+      <form id="settings-form" autocomplete="off">
+        <label>Name <input name="name" type="text"></label>
+        <label>Provider <input name="provider" type="text"></label>
+        <label>Technology <input name="technology" type="text"></label>
+        <label>Advertised upload (Mbit/s) <input name="advertised_up_mbps" type="text" inputmode="decimal"></label>
+        <label>Advertised download (Mbit/s) <input name="advertised_down_mbps" type="text" inputmode="decimal"></label>
+        <label>Commonly available upload (Mbit/s) <input name="bdr_up_mbps" type="text" inputmode="decimal"></label>
+        <label>Commonly available download (Mbit/s) <input name="bdr_down_mbps" type="text" inputmode="decimal"></label>
+        <label class="wide">NetMeter URL <input name="netmeter_url" type="text"></label>
+        <label>Other-traffic limit (Mbit/s) <input name="other_limit_mbps" type="text" inputmode="decimal" placeholder="off">
+          <span class="hint">Tests where other devices used more than this (download or upload) in the 60 s before the test are left out of the charts and of sheet 1 of the Excel export, like tests whose UniFi data are nok. They stay in the table and in the Log sheet. Empty = off; decimal comma or point.</span></label>
+        <label class="check"><input name="other_limit_during" type="checkbox"> <span class="check-text">Also apply the limit to the traffic during the test</span>
+          <span class="hint">The router reports only every ~20 s, so the during-test figure is often skewed by the test itself.</span></label>
+        <div class="wide form-actions">
+          <button type="submit" class="primary">Save</button>
+          <span id="settings-msg" class="small" role="status"></span>
+        </div>
+      </form>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <span id="version">Version –</span> ·
+  <a href="/export.json">measurements JSON</a>
+</footer>
+
+<script src="/static/vendor/echarts.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

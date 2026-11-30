@@ -1,0 +1,3486 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "20261110T005501-f1ca",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "00:55",
+      "started_at": "2026-11-10T00:55:01+01:00",
+      "finished_at": "2026-11-10T00:56:01+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T00:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 422.91,
+        "upload_mbps": 107.27,
+        "ping_median_ms": 10.87,
+        "ping_min_ms": 9.24,
+        "jitter_ms": 1.66,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T005501-f1ca",
+        "open_test_uuid": "Odemo-20261110T005501-f1ca",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T005501-f1ca",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 44.5,
+        "cpu_max_core_pct": 76.3
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.42,
+          "wan_up_mbps": 1.69,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.41,
+          "other_up_mbps": 1.68,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 427.09,
+          "wan_up_mbps": 107.8,
+          "self_dw_mbps": 422.91,
+          "self_up_mbps": 107.27,
+          "other_dw_mbps": 4.17,
+          "other_up_mbps": 0.53,
+          "coverage": 0.96,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261110T025500-c32d",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "02:55",
+      "started_at": "2026-11-10T02:55:00+01:00",
+      "finished_at": "2026-11-10T02:56:01+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T02:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 425.57,
+        "upload_mbps": 110.35,
+        "ping_median_ms": 5.57,
+        "ping_min_ms": 4.73,
+        "jitter_ms": 0.96,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T025500-c32d",
+        "open_test_uuid": "Odemo-20261110T025500-c32d",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T025500-c32d",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 40.4,
+        "cpu_max_core_pct": 82.7
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 14,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 4.32,
+          "wan_up_mbps": 1.55,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 4.31,
+          "other_up_mbps": 1.54,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 426.97,
+          "wan_up_mbps": 110.81,
+          "self_dw_mbps": 425.57,
+          "self_up_mbps": 110.35,
+          "other_dw_mbps": 1.4,
+          "other_up_mbps": 0.46,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261110T045502-97c0",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "04:55",
+      "started_at": "2026-11-10T04:55:02+01:00",
+      "finished_at": "2026-11-10T04:55:45+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T04:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 371.87,
+        "upload_mbps": 118.96,
+        "ping_median_ms": 9.61,
+        "ping_min_ms": 8.17,
+        "jitter_ms": 1.11,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T045502-97c0",
+        "open_test_uuid": "Odemo-20261110T045502-97c0",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T045502-97c0",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 53.6,
+        "cpu_max_core_pct": 96.9
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 4.11,
+          "wan_up_mbps": 1.94,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 4.1,
+          "other_up_mbps": 1.93,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        },
+        "during": {
+          "wan_dw_mbps": 373.0,
+          "wan_up_mbps": 119.52,
+          "self_dw_mbps": 371.87,
+          "self_up_mbps": 118.96,
+          "other_dw_mbps": 1.14,
+          "other_up_mbps": 0.57,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261110T065503-5894",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "06:55",
+      "started_at": "2026-11-10T06:55:03+01:00",
+      "finished_at": "2026-11-10T06:55:54+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T06:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 438.21,
+        "upload_mbps": 111.28,
+        "ping_median_ms": 9.46,
+        "ping_min_ms": 8.04,
+        "jitter_ms": 0.8,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T065503-5894",
+        "open_test_uuid": "Odemo-20261110T065503-5894",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T065503-5894",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 48.7,
+        "cpu_max_core_pct": 91.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 24,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 5.96,
+          "wan_up_mbps": 0.26,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 5.95,
+          "other_up_mbps": 0.25,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 442.88,
+          "wan_up_mbps": 112.33,
+          "self_dw_mbps": 438.21,
+          "self_up_mbps": 111.28,
+          "other_dw_mbps": 4.67,
+          "other_up_mbps": 1.04,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261110T085500-5738",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "08:55",
+      "started_at": "2026-11-10T08:55:00+01:00",
+      "finished_at": "2026-11-10T08:55:45+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T08:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 402.54,
+        "upload_mbps": 124.5,
+        "ping_median_ms": 7.52,
+        "ping_min_ms": 6.39,
+        "jitter_ms": 0.85,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T085500-5738",
+        "open_test_uuid": "Odemo-20261110T085500-5738",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T085500-5738",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 47.6,
+        "cpu_max_core_pct": 99.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 26,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 1.76,
+          "wan_up_mbps": 1.85,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 1.75,
+          "other_up_mbps": 1.84,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 405.63,
+          "wan_up_mbps": 126.4,
+          "self_dw_mbps": 402.54,
+          "self_up_mbps": 124.5,
+          "other_dw_mbps": 3.08,
+          "other_up_mbps": 1.9,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261110T105502-422c",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "10:55",
+      "started_at": "2026-11-10T10:55:02+01:00",
+      "finished_at": "2026-11-10T10:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T10:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 388.68,
+        "upload_mbps": 101.82,
+        "ping_median_ms": 6.8,
+        "ping_min_ms": 5.78,
+        "jitter_ms": 1.73,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T105502-422c",
+        "open_test_uuid": "Odemo-20261110T105502-422c",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T105502-422c",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 54.4,
+        "cpu_max_core_pct": 76.2
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 14,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.95,
+          "wan_up_mbps": 0.79,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.94,
+          "other_up_mbps": 0.78,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 391.17,
+          "wan_up_mbps": 103.45,
+          "self_dw_mbps": 388.68,
+          "self_up_mbps": 101.82,
+          "other_dw_mbps": 2.48,
+          "other_up_mbps": 1.63,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261110T125502-2ee6",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "12:55",
+      "started_at": "2026-11-10T12:55:02+01:00",
+      "finished_at": "2026-11-10T12:56:07+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T12:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 437.78,
+        "upload_mbps": 111.01,
+        "ping_median_ms": 9.88,
+        "ping_min_ms": 8.4,
+        "jitter_ms": 1.68,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T125502-2ee6",
+        "open_test_uuid": "Odemo-20261110T125502-2ee6",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T125502-2ee6",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 48.8,
+        "cpu_max_core_pct": 95.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 18,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.45,
+          "wan_up_mbps": 1.89,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.44,
+          "other_up_mbps": 1.88,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 440.5,
+          "wan_up_mbps": 112.52,
+          "self_dw_mbps": 437.78,
+          "self_up_mbps": 111.01,
+          "other_dw_mbps": 2.72,
+          "other_up_mbps": 1.51,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261110T145500-5617",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "14:55",
+      "started_at": "2026-11-10T14:55:00+01:00",
+      "finished_at": "2026-11-10T14:56:01+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T14:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 428.27,
+        "upload_mbps": 116.07,
+        "ping_median_ms": 9.57,
+        "ping_min_ms": 8.14,
+        "jitter_ms": 1.47,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T145500-5617",
+        "open_test_uuid": "Odemo-20261110T145500-5617",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T145500-5617",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 41.8,
+        "cpu_max_core_pct": 91.3
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 5.68,
+          "wan_up_mbps": 1.04,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 5.67,
+          "other_up_mbps": 1.03,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 430.59,
+          "wan_up_mbps": 116.92,
+          "self_dw_mbps": 428.27,
+          "self_up_mbps": 116.07,
+          "other_dw_mbps": 2.32,
+          "other_up_mbps": 0.84,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261110T165502-0aa8",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "16:55",
+      "started_at": "2026-11-10T16:55:02+01:00",
+      "finished_at": "2026-11-10T16:55:49+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T16:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 402.91,
+        "upload_mbps": 109.65,
+        "ping_median_ms": 6.82,
+        "ping_min_ms": 5.8,
+        "jitter_ms": 0.75,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T165502-0aa8",
+        "open_test_uuid": "Odemo-20261110T165502-0aa8",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T165502-0aa8",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 35.4,
+        "cpu_max_core_pct": 74.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.69,
+          "wan_up_mbps": 0.95,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.68,
+          "other_up_mbps": 0.94,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 406.18,
+          "wan_up_mbps": 110.09,
+          "self_dw_mbps": 402.91,
+          "self_up_mbps": 109.65,
+          "other_dw_mbps": 3.27,
+          "other_up_mbps": 0.44,
+          "coverage": 1.0,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261110T185503-da43",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "18:55",
+      "started_at": "2026-11-10T18:55:03+01:00",
+      "finished_at": "2026-11-10T18:55:44+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T18:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 303.81,
+        "upload_mbps": 103.56,
+        "ping_median_ms": 11.83,
+        "ping_min_ms": 10.05,
+        "jitter_ms": 1.04,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T185503-da43",
+        "open_test_uuid": "Odemo-20261110T185503-da43",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T185503-da43",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 53.4,
+        "cpu_max_core_pct": 73.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 17,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.03,
+          "wan_up_mbps": 0.68,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.02,
+          "other_up_mbps": 0.67,
+          "coverage": 0.97,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 309.31,
+          "wan_up_mbps": 104.15,
+          "self_dw_mbps": 303.81,
+          "self_up_mbps": 103.56,
+          "other_dw_mbps": 5.5,
+          "other_up_mbps": 0.6,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261110T205502-ebf4",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "20:55",
+      "started_at": "2026-11-10T20:55:02+01:00",
+      "finished_at": "2026-11-10T20:55:47+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T20:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 281.07,
+        "upload_mbps": 104.19,
+        "ping_median_ms": 12.11,
+        "ping_min_ms": 10.3,
+        "jitter_ms": 1.05,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T205502-ebf4",
+        "open_test_uuid": "Odemo-20261110T205502-ebf4",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T205502-ebf4",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 55.7,
+        "cpu_max_core_pct": 96.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 26,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 5.69,
+          "wan_up_mbps": 1.07,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 5.68,
+          "other_up_mbps": 1.06,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 281.67,
+          "wan_up_mbps": 105.34,
+          "self_dw_mbps": 281.07,
+          "self_up_mbps": 104.19,
+          "other_dw_mbps": 0.59,
+          "other_up_mbps": 1.15,
+          "coverage": 0.98,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261110T225501-cdfd",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-10",
+      "slot_time": "22:55",
+      "started_at": "2026-11-10T22:55:01+01:00",
+      "finished_at": "2026-11-10T22:56:09+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T22:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 332.25,
+        "upload_mbps": 106.98,
+        "ping_median_ms": 12.72,
+        "ping_min_ms": 10.81,
+        "jitter_ms": 1.2,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T225501-cdfd",
+        "open_test_uuid": "Odemo-20261110T225501-cdfd",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T225501-cdfd",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 42.0,
+        "cpu_max_core_pct": 74.7
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 6.53,
+          "wan_up_mbps": 1.17,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 6.52,
+          "other_up_mbps": 1.16,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 333.52,
+          "wan_up_mbps": 108.33,
+          "self_dw_mbps": 332.25,
+          "self_up_mbps": 106.98,
+          "other_dw_mbps": 1.28,
+          "other_up_mbps": 1.35,
+          "coverage": 0.97,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261110T151230-7822",
+      "trigger": "manual",
+      "slot_date": null,
+      "slot_time": null,
+      "started_at": "2026-11-10T15:12:30+01:00",
+      "finished_at": "2026-11-10T15:13:12+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-10T15:12:30+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 391.24,
+        "upload_mbps": 123.76,
+        "ping_median_ms": 8.34,
+        "ping_min_ms": 7.08,
+        "jitter_ms": 0.78,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261110T151230-7822",
+        "open_test_uuid": "Odemo-20261110T151230-7822",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261110T151230-7822",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 53.1,
+        "cpu_max_core_pct": 72.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 16,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 1.5,
+          "wan_up_mbps": 1.12,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 1.49,
+          "other_up_mbps": 1.11,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 394.84,
+          "wan_up_mbps": 125.44,
+          "self_dw_mbps": 391.24,
+          "self_up_mbps": 123.76,
+          "other_dw_mbps": 3.6,
+          "other_up_mbps": 1.68,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261111T005500-454c",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "00:55",
+      "started_at": "2026-11-11T00:55:00+01:00",
+      "finished_at": "2026-11-11T00:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T00:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 442.89,
+        "upload_mbps": 101.94,
+        "ping_median_ms": 12.01,
+        "ping_min_ms": 10.2,
+        "jitter_ms": 0.96,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T005500-454c",
+        "open_test_uuid": "Odemo-20261111T005500-454c",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T005500-454c",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 48.8,
+        "cpu_max_core_pct": 73.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 14,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.37,
+          "wan_up_mbps": 0.82,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.36,
+          "other_up_mbps": 0.81,
+          "coverage": 1.0,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 447.86,
+          "wan_up_mbps": 102.62,
+          "self_dw_mbps": 442.89,
+          "self_up_mbps": 101.94,
+          "other_dw_mbps": 4.97,
+          "other_up_mbps": 0.68,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261111T025500-3a87",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "02:55",
+      "started_at": "2026-11-11T02:55:00+01:00",
+      "finished_at": "2026-11-11T02:55:54+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T02:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 421.7,
+        "upload_mbps": 113.26,
+        "ping_median_ms": 8.67,
+        "ping_min_ms": 7.37,
+        "jitter_ms": 2.04,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T025500-3a87",
+        "open_test_uuid": "Odemo-20261111T025500-3a87",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T025500-3a87",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 57.4,
+        "cpu_max_core_pct": 73.2
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 14,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 6.66,
+          "wan_up_mbps": 0.12,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 6.65,
+          "other_up_mbps": 0.11,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 424.18,
+          "wan_up_mbps": 114.91,
+          "self_dw_mbps": 421.7,
+          "self_up_mbps": 113.26,
+          "other_dw_mbps": 2.48,
+          "other_up_mbps": 1.65,
+          "coverage": 0.96,
+          "low_confidence": false,
+          "samples": 4
+        }
+      }
+    },
+    {
+      "id": "20261111T045501-5161",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "04:55",
+      "started_at": "2026-11-11T04:55:01+01:00",
+      "finished_at": "2026-11-11T04:56:04+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T04:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 407.29,
+        "upload_mbps": 107.53,
+        "ping_median_ms": 6.84,
+        "ping_min_ms": 5.81,
+        "jitter_ms": 1.38,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T045501-5161",
+        "open_test_uuid": "Odemo-20261111T045501-5161",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T045501-5161",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 56.1,
+        "cpu_max_core_pct": 83.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 20,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 6.49,
+          "wan_up_mbps": 1.13,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 6.48,
+          "other_up_mbps": 1.12,
+          "coverage": 0.96,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 408.81,
+          "wan_up_mbps": 108.49,
+          "self_dw_mbps": 407.29,
+          "self_up_mbps": 107.53,
+          "other_dw_mbps": 1.52,
+          "other_up_mbps": 0.95,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261111T065502-e652",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "06:55",
+      "started_at": "2026-11-11T06:55:02+01:00",
+      "finished_at": "2026-11-11T06:55:54+01:00",
+      "status": "failed",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T06:55:02+01:00",
+          "error": "Timeout waiting for result",
+          "screenshot": null
+        },
+        {
+          "started_at": "2026-11-11T06:56:32+01:00",
+          "error": "Measurement server unreachable",
+          "screenshot": "artifacts/20261111T065502-e652-2.png"
+        }
+      ],
+      "result": null,
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 42.8,
+        "cpu_max_core_pct": 71.9
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.76,
+          "wan_up_mbps": 1.94,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.75,
+          "other_up_mbps": 1.93,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": null
+      }
+    },
+    {
+      "id": "20261111T085503-9d59",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "08:55",
+      "started_at": "2026-11-11T08:55:03+01:00",
+      "finished_at": "2026-11-11T08:55:49+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T08:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 452.32,
+        "upload_mbps": 109.43,
+        "ping_median_ms": 10.87,
+        "ping_min_ms": 9.24,
+        "jitter_ms": 1.45,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T085503-9d59",
+        "open_test_uuid": "Odemo-20261111T085503-9d59",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T085503-9d59",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 41.2,
+        "cpu_max_core_pct": 72.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 18,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.9,
+          "wan_up_mbps": 1.53,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.89,
+          "other_up_mbps": 1.52,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 456.18,
+          "wan_up_mbps": 111.31,
+          "self_dw_mbps": 452.32,
+          "self_up_mbps": 109.43,
+          "other_dw_mbps": 3.86,
+          "other_up_mbps": 1.88,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261111T105502-2f20",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "10:55",
+      "started_at": "2026-11-11T10:55:02+01:00",
+      "finished_at": "2026-11-11T10:55:49+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T10:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 424.1,
+        "upload_mbps": 118.86,
+        "ping_median_ms": 10.22,
+        "ping_min_ms": 8.69,
+        "jitter_ms": 0.4,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T105502-2f20",
+        "open_test_uuid": "Odemo-20261111T105502-2f20",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T105502-2f20",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 40.5,
+        "cpu_max_core_pct": 94.2
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 20,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.76,
+          "wan_up_mbps": 1.15,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.75,
+          "other_up_mbps": 1.14,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 424.23,
+          "wan_up_mbps": 118.88,
+          "self_dw_mbps": 424.1,
+          "self_up_mbps": 118.86,
+          "other_dw_mbps": 0.13,
+          "other_up_mbps": 0.02,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261111T125501-58b3",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "12:55",
+      "started_at": "2026-11-11T12:55:01+01:00",
+      "finished_at": "2026-11-11T12:55:46+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T12:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 422.11,
+        "upload_mbps": 111.24,
+        "ping_median_ms": 7.68,
+        "ping_min_ms": 6.53,
+        "jitter_ms": 1.54,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T125501-58b3",
+        "open_test_uuid": "Odemo-20261111T125501-58b3",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T125501-58b3",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 54.4,
+        "cpu_max_core_pct": 99.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.58,
+          "wan_up_mbps": 1.45,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.57,
+          "other_up_mbps": 1.44,
+          "coverage": 0.97,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 423.87,
+          "wan_up_mbps": 113.02,
+          "self_dw_mbps": 422.11,
+          "self_up_mbps": 111.24,
+          "other_dw_mbps": 1.76,
+          "other_up_mbps": 1.79,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261111T145501-7e9d",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "14:55",
+      "started_at": "2026-11-11T14:55:01+01:00",
+      "finished_at": "2026-11-11T14:55:49+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T14:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 424.32,
+        "upload_mbps": 105.72,
+        "ping_median_ms": 9.36,
+        "ping_min_ms": 7.96,
+        "jitter_ms": 0.49,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T145501-7e9d",
+        "open_test_uuid": "Odemo-20261111T145501-7e9d",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T145501-7e9d",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 54.4,
+        "cpu_max_core_pct": 90.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 6.5,
+          "wan_up_mbps": 1.14,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 6.49,
+          "other_up_mbps": 1.13,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 427.04,
+          "wan_up_mbps": 106.52,
+          "self_dw_mbps": 424.32,
+          "self_up_mbps": 105.72,
+          "other_dw_mbps": 2.72,
+          "other_up_mbps": 0.79,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261111T165503-46cd",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "16:55",
+      "started_at": "2026-11-11T16:55:03+01:00",
+      "finished_at": "2026-11-11T16:56:01+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T16:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 423.96,
+        "upload_mbps": 122.19,
+        "ping_median_ms": 9.27,
+        "ping_min_ms": 7.88,
+        "jitter_ms": 2.01,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T165503-46cd",
+        "open_test_uuid": "Odemo-20261111T165503-46cd",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T165503-46cd",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 38.1,
+        "cpu_max_core_pct": 77.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 18,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.3,
+          "wan_up_mbps": 0.86,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.29,
+          "other_up_mbps": 0.85,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 426.87,
+          "wan_up_mbps": 122.54,
+          "self_dw_mbps": 423.96,
+          "self_up_mbps": 122.19,
+          "other_dw_mbps": 2.92,
+          "other_up_mbps": 0.36,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261111T185501-733b",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "18:55",
+      "started_at": "2026-11-11T18:55:01+01:00",
+      "finished_at": "2026-11-11T18:56:03+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T18:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 294.27,
+        "upload_mbps": 100.87,
+        "ping_median_ms": 13.05,
+        "ping_min_ms": 11.1,
+        "jitter_ms": 1.57,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T185501-733b",
+        "open_test_uuid": "Odemo-20261111T185501-733b",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T185501-733b",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 45.3,
+        "cpu_max_core_pct": 86.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.36,
+          "wan_up_mbps": 0.62,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.35,
+          "other_up_mbps": 0.61,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 299.8,
+          "wan_up_mbps": 102.4,
+          "self_dw_mbps": 294.27,
+          "self_up_mbps": 100.87,
+          "other_dw_mbps": 5.53,
+          "other_up_mbps": 1.53,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261111T205501-be44",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "20:55",
+      "started_at": "2026-11-11T20:55:01+01:00",
+      "finished_at": "2026-11-11T20:55:46+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T20:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 341.93,
+        "upload_mbps": 104.51,
+        "ping_median_ms": 10.27,
+        "ping_min_ms": 8.73,
+        "jitter_ms": 1.8,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T205501-be44",
+        "open_test_uuid": "Odemo-20261111T205501-be44",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T205501-be44",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 52.5,
+        "cpu_max_core_pct": 92.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 23,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.86,
+          "wan_up_mbps": 0.33,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.85,
+          "other_up_mbps": 0.32,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 345.35,
+          "wan_up_mbps": 104.86,
+          "self_dw_mbps": 341.93,
+          "self_up_mbps": 104.51,
+          "other_dw_mbps": 3.43,
+          "other_up_mbps": 0.35,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        }
+      }
+    },
+    {
+      "id": "20261111T225500-c498",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-11",
+      "slot_time": "22:55",
+      "started_at": "2026-11-11T22:55:00+01:00",
+      "finished_at": "2026-11-11T22:55:56+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-11T22:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 304.29,
+        "upload_mbps": 101.06,
+        "ping_median_ms": 14.32,
+        "ping_min_ms": 12.17,
+        "jitter_ms": 1.74,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261111T225500-c498",
+        "open_test_uuid": "Odemo-20261111T225500-c498",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261111T225500-c498",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 56.1,
+        "cpu_max_core_pct": 86.3
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 14,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 4.29,
+          "wan_up_mbps": 0.27,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 4.28,
+          "other_up_mbps": 0.26,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 305.89,
+          "wan_up_mbps": 102.89,
+          "self_dw_mbps": 304.29,
+          "self_up_mbps": 101.06,
+          "other_dw_mbps": 1.61,
+          "other_up_mbps": 1.83,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 4
+        }
+      }
+    },
+    {
+      "id": "20261112T005500-c3c3",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "00:55",
+      "started_at": "2026-11-12T00:55:00+01:00",
+      "finished_at": "2026-11-12T00:56:10+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T00:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 413.35,
+        "upload_mbps": 128.94,
+        "ping_median_ms": 7.17,
+        "ping_min_ms": 6.1,
+        "jitter_ms": 1.7,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T005500-c3c3",
+        "open_test_uuid": "Odemo-20261112T005500-c3c3",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T005500-c3c3",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 55.1,
+        "cpu_max_core_pct": 83.0
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 16,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.3,
+          "wan_up_mbps": 0.93,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.29,
+          "other_up_mbps": 0.92,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 419.1,
+          "wan_up_mbps": 129.18,
+          "self_dw_mbps": 413.35,
+          "self_up_mbps": 128.94,
+          "other_dw_mbps": 5.76,
+          "other_up_mbps": 0.24,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261112T025502-6132",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "02:55",
+      "started_at": "2026-11-12T02:55:02+01:00",
+      "finished_at": "2026-11-12T02:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T02:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 400.17,
+        "upload_mbps": 110.0,
+        "ping_median_ms": 8.87,
+        "ping_min_ms": 7.54,
+        "jitter_ms": 1.24,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T025502-6132",
+        "open_test_uuid": "Odemo-20261112T025502-6132",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T025502-6132",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 46.0,
+        "cpu_max_core_pct": 70.6
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 24,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.79,
+          "wan_up_mbps": 0.56,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.78,
+          "other_up_mbps": 0.55,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 401.88,
+          "wan_up_mbps": 111.08,
+          "self_dw_mbps": 400.17,
+          "self_up_mbps": 110.0,
+          "other_dw_mbps": 1.71,
+          "other_up_mbps": 1.08,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261112T045503-b6c2",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "04:55",
+      "started_at": "2026-11-12T04:55:03+01:00",
+      "finished_at": "2026-11-12T04:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T04:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 372.8,
+        "upload_mbps": 117.77,
+        "ping_median_ms": 5.23,
+        "ping_min_ms": 4.44,
+        "jitter_ms": 0.21,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T045503-b6c2",
+        "open_test_uuid": "Odemo-20261112T045503-b6c2",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T045503-b6c2",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 45.5,
+        "cpu_max_core_pct": 73.7
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 17,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 4.65,
+          "wan_up_mbps": 0.83,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 4.64,
+          "other_up_mbps": 0.82,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 378.23,
+          "wan_up_mbps": 117.82,
+          "self_dw_mbps": 372.8,
+          "self_up_mbps": 117.77,
+          "other_dw_mbps": 5.42,
+          "other_up_mbps": 0.05,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261112T065501-dfd4",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "06:55",
+      "started_at": "2026-11-12T06:55:01+01:00",
+      "finished_at": "2026-11-12T06:55:57+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T06:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 401.83,
+        "upload_mbps": 99.85,
+        "ping_median_ms": 10.93,
+        "ping_min_ms": 9.29,
+        "jitter_ms": 0.62,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T065501-dfd4",
+        "open_test_uuid": "Odemo-20261112T065501-dfd4",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T065501-dfd4",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 51.9,
+        "cpu_max_core_pct": 92.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 0.21,
+          "wan_up_mbps": 0.94,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 0.2,
+          "other_up_mbps": 0.93,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 405.07,
+          "wan_up_mbps": 100.52,
+          "self_dw_mbps": 401.83,
+          "self_up_mbps": 99.85,
+          "other_dw_mbps": 3.24,
+          "other_up_mbps": 0.68,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261112T085503-65d3",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "08:55",
+      "started_at": "2026-11-12T08:55:03+01:00",
+      "finished_at": "2026-11-12T08:56:12+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T08:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 421.75,
+        "upload_mbps": 85.68,
+        "ping_median_ms": 7.3,
+        "ping_min_ms": 6.2,
+        "jitter_ms": 0.61,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T085503-65d3",
+        "open_test_uuid": "Odemo-20261112T085503-65d3",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T085503-65d3",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 46.5,
+        "cpu_max_core_pct": 95.0
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 20,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.51,
+          "wan_up_mbps": 1.45,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.5,
+          "other_up_mbps": 1.44,
+          "coverage": 1.0,
+          "low_confidence": false,
+          "samples": 8
+        },
+        "during": {
+          "wan_dw_mbps": 422.77,
+          "wan_up_mbps": 86.92,
+          "self_dw_mbps": 421.75,
+          "self_up_mbps": 85.68,
+          "other_dw_mbps": 1.02,
+          "other_up_mbps": 1.24,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261112T105503-22af",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "10:55",
+      "started_at": "2026-11-12T10:55:03+01:00",
+      "finished_at": "2026-11-12T10:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T10:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 413.83,
+        "upload_mbps": 104.26,
+        "ping_median_ms": 10.79,
+        "ping_min_ms": 9.17,
+        "jitter_ms": 1.28,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T105503-22af",
+        "open_test_uuid": "Odemo-20261112T105503-22af",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T105503-22af",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 59.7,
+        "cpu_max_core_pct": 77.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 24,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.47,
+          "wan_up_mbps": 0.14,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.46,
+          "other_up_mbps": 0.13,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 417.63,
+          "wan_up_mbps": 106.14,
+          "self_dw_mbps": 413.83,
+          "self_up_mbps": 104.26,
+          "other_dw_mbps": 3.8,
+          "other_up_mbps": 1.87,
+          "coverage": 0.96,
+          "low_confidence": false,
+          "samples": 4
+        }
+      }
+    },
+    {
+      "id": "20261112T125500-9b7a",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "12:55",
+      "started_at": "2026-11-12T12:55:00+01:00",
+      "finished_at": "2026-11-12T12:55:44+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T12:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 374.33,
+        "upload_mbps": 108.85,
+        "ping_median_ms": 11.34,
+        "ping_min_ms": 9.64,
+        "jitter_ms": 1.67,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T125500-9b7a",
+        "open_test_uuid": "Odemo-20261112T125500-9b7a",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T125500-9b7a",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 46.6,
+        "cpu_max_core_pct": 77.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 16,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.84,
+          "wan_up_mbps": 0.19,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.83,
+          "other_up_mbps": 0.18,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        },
+        "during": {
+          "wan_dw_mbps": 377.87,
+          "wan_up_mbps": 108.99,
+          "self_dw_mbps": 374.33,
+          "self_up_mbps": 108.85,
+          "other_dw_mbps": 3.54,
+          "other_up_mbps": 0.14,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261112T145501-9bda",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "14:55",
+      "started_at": "2026-11-12T14:55:01+01:00",
+      "finished_at": "2026-11-12T14:55:47+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T14:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 423.68,
+        "upload_mbps": 100.02,
+        "ping_median_ms": 10.32,
+        "ping_min_ms": 8.78,
+        "jitter_ms": 1.49,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T145501-9bda",
+        "open_test_uuid": "Odemo-20261112T145501-9bda",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T145501-9bda",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 48.2,
+        "cpu_max_core_pct": 77.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.3,
+          "wan_up_mbps": 0.24,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.29,
+          "other_up_mbps": 0.23,
+          "coverage": 0.97,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 427.63,
+          "wan_up_mbps": 100.96,
+          "self_dw_mbps": 423.68,
+          "self_up_mbps": 100.02,
+          "other_dw_mbps": 3.95,
+          "other_up_mbps": 0.94,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261112T165502-cca7",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "16:55",
+      "started_at": "2026-11-12T16:55:02+01:00",
+      "finished_at": "2026-11-12T16:55:47+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T16:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 451.72,
+        "upload_mbps": 109.49,
+        "ping_median_ms": 7.51,
+        "ping_min_ms": 6.38,
+        "jitter_ms": 0.45,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T165502-cca7",
+        "open_test_uuid": "Odemo-20261112T165502-cca7",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T165502-cca7",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 47.1,
+        "cpu_max_core_pct": 77.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 23,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.77,
+          "wan_up_mbps": 0.52,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.76,
+          "other_up_mbps": 0.51,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 8
+        },
+        "during": {
+          "wan_dw_mbps": 453.18,
+          "wan_up_mbps": 110.81,
+          "self_dw_mbps": 451.72,
+          "self_up_mbps": 109.49,
+          "other_dw_mbps": 1.47,
+          "other_up_mbps": 1.32,
+          "coverage": 0.97,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261112T185501-54cd",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "18:55",
+      "started_at": "2026-11-12T18:55:01+01:00",
+      "finished_at": "2026-11-12T18:56:08+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T18:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 339.71,
+        "upload_mbps": 114.14,
+        "ping_median_ms": 14.96,
+        "ping_min_ms": 12.71,
+        "jitter_ms": 1.05,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T185501-54cd",
+        "open_test_uuid": "Odemo-20261112T185501-54cd",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T185501-54cd",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 59.3,
+        "cpu_max_core_pct": 83.3
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 1.36,
+          "wan_up_mbps": 1.9,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 1.35,
+          "other_up_mbps": 1.89,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 340.54,
+          "wan_up_mbps": 114.41,
+          "self_dw_mbps": 339.71,
+          "self_up_mbps": 114.14,
+          "other_dw_mbps": 0.83,
+          "other_up_mbps": 0.28,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261112T205500-3678",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "20:55",
+      "started_at": "2026-11-12T20:55:00+01:00",
+      "finished_at": "2026-11-12T20:55:47+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T20:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 332.65,
+        "upload_mbps": 108.66,
+        "ping_median_ms": 11.74,
+        "ping_min_ms": 9.98,
+        "jitter_ms": 0.57,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T205500-3678",
+        "open_test_uuid": "Odemo-20261112T205500-3678",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T205500-3678",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 44.9,
+        "cpu_max_core_pct": 84.8
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 15,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.65,
+          "wan_up_mbps": 0.19,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.64,
+          "other_up_mbps": 0.18,
+          "coverage": 0.96,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 337.99,
+          "wan_up_mbps": 109.09,
+          "self_dw_mbps": 332.65,
+          "self_up_mbps": 108.66,
+          "other_dw_mbps": 5.33,
+          "other_up_mbps": 0.43,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261112T225503-586a",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-12",
+      "slot_time": "22:55",
+      "started_at": "2026-11-12T22:55:03+01:00",
+      "finished_at": "2026-11-12T22:55:46+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T22:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 309.63,
+        "upload_mbps": 112.1,
+        "ping_median_ms": 12.36,
+        "ping_min_ms": 10.51,
+        "jitter_ms": 1.18,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T225503-586a",
+        "open_test_uuid": "Odemo-20261112T225503-586a",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T225503-586a",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 40.6,
+        "cpu_max_core_pct": 77.0
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.15,
+          "wan_up_mbps": 0.42,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.14,
+          "other_up_mbps": 0.41,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 312.41,
+          "wan_up_mbps": 113.26,
+          "self_dw_mbps": 309.63,
+          "self_up_mbps": 112.1,
+          "other_dw_mbps": 2.78,
+          "other_up_mbps": 1.16,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261112T151230-285f",
+      "trigger": "manual",
+      "slot_date": null,
+      "slot_time": null,
+      "started_at": "2026-11-12T15:12:30+01:00",
+      "finished_at": "2026-11-12T15:13:11+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-12T15:12:30+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 449.24,
+        "upload_mbps": 114.25,
+        "ping_median_ms": 9.67,
+        "ping_min_ms": 8.22,
+        "jitter_ms": 1.23,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261112T151230-285f",
+        "open_test_uuid": "Odemo-20261112T151230-285f",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261112T151230-285f",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 35.4,
+        "cpu_max_core_pct": 70.2
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.69,
+          "wan_up_mbps": 0.83,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.68,
+          "other_up_mbps": 0.82,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 451.64,
+          "wan_up_mbps": 116.01,
+          "self_dw_mbps": 449.24,
+          "self_up_mbps": 114.25,
+          "other_dw_mbps": 2.4,
+          "other_up_mbps": 1.76,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        }
+      }
+    },
+    {
+      "id": "20261113T005503-c24c",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "00:55",
+      "started_at": "2026-11-13T00:55:03+01:00",
+      "finished_at": "2026-11-13T00:55:51+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T00:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 414.02,
+        "upload_mbps": 108.6,
+        "ping_median_ms": 8.56,
+        "ping_min_ms": 7.27,
+        "jitter_ms": 1.37,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T005503-c24c",
+        "open_test_uuid": "Odemo-20261113T005503-c24c",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T005503-c24c",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 38.2,
+        "cpu_max_core_pct": 83.9
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 18,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.27,
+          "wan_up_mbps": 0.17,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.26,
+          "other_up_mbps": 0.16,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 414.27,
+          "wan_up_mbps": 109.15,
+          "self_dw_mbps": 414.02,
+          "self_up_mbps": 108.6,
+          "other_dw_mbps": 0.26,
+          "other_up_mbps": 0.55,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261113T025501-e520",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "02:55",
+      "started_at": "2026-11-13T02:55:01+01:00",
+      "finished_at": "2026-11-13T02:55:53+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T02:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 447.36,
+        "upload_mbps": 104.02,
+        "ping_median_ms": 6.33,
+        "ping_min_ms": 5.38,
+        "jitter_ms": 1.06,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T025501-e520",
+        "open_test_uuid": "Odemo-20261113T025501-e520",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T025501-e520",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 43.2,
+        "cpu_max_core_pct": 78.0
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 18,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 5.2,
+          "wan_up_mbps": 0.56,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 5.19,
+          "other_up_mbps": 0.55,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 448.41,
+          "wan_up_mbps": 104.87,
+          "self_dw_mbps": 447.36,
+          "self_up_mbps": 104.02,
+          "other_dw_mbps": 1.05,
+          "other_up_mbps": 0.86,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261113T045502-d926",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "04:55",
+      "started_at": "2026-11-13T04:55:02+01:00",
+      "finished_at": "2026-11-13T04:56:11+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T04:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 418.77,
+        "upload_mbps": 97.74,
+        "ping_median_ms": 8.44,
+        "ping_min_ms": 7.17,
+        "jitter_ms": 1.28,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T045502-d926",
+        "open_test_uuid": "Odemo-20261113T045502-d926",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T045502-d926",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 51.6,
+        "cpu_max_core_pct": 91.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 4.96,
+          "wan_up_mbps": 1.95,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 4.95,
+          "other_up_mbps": 1.94,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 424.63,
+          "wan_up_mbps": 98.05,
+          "self_dw_mbps": 418.77,
+          "self_up_mbps": 97.74,
+          "other_dw_mbps": 5.86,
+          "other_up_mbps": 0.3,
+          "coverage": 0.98,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261113T065500-32d5",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "06:55",
+      "started_at": "2026-11-13T06:55:00+01:00",
+      "finished_at": "2026-11-13T06:55:50+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T06:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 413.4,
+        "upload_mbps": 100.6,
+        "ping_median_ms": 8.86,
+        "ping_min_ms": 7.53,
+        "jitter_ms": 1.29,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T065500-32d5",
+        "open_test_uuid": "Odemo-20261113T065500-32d5",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T065500-32d5",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 36.0,
+        "cpu_max_core_pct": 85.9
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 21,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 5.38,
+          "wan_up_mbps": 1.8,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 5.37,
+          "other_up_mbps": 1.79,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 413.55,
+          "wan_up_mbps": 101.65,
+          "self_dw_mbps": 413.4,
+          "self_up_mbps": 100.6,
+          "other_dw_mbps": 0.15,
+          "other_up_mbps": 1.05,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261113T085503-8546",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "08:55",
+      "started_at": "2026-11-13T08:55:03+01:00",
+      "finished_at": "2026-11-13T08:56:08+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T08:55:03+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 423.38,
+        "upload_mbps": 109.1,
+        "ping_median_ms": 11.44,
+        "ping_min_ms": 9.72,
+        "jitter_ms": 1.71,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T085503-8546",
+        "open_test_uuid": "Odemo-20261113T085503-8546",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T085503-8546",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 44.5,
+        "cpu_max_core_pct": 73.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 24,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.57,
+          "wan_up_mbps": 0.91,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.56,
+          "other_up_mbps": 0.9,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 424.62,
+          "wan_up_mbps": 110.94,
+          "self_dw_mbps": 423.38,
+          "self_up_mbps": 109.1,
+          "other_dw_mbps": 1.23,
+          "other_up_mbps": 1.85,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261113T105500-0f7f",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "10:55",
+      "started_at": "2026-11-13T10:55:00+01:00",
+      "finished_at": "2026-11-13T10:56:08+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T10:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 411.02,
+        "upload_mbps": 113.85,
+        "ping_median_ms": 7.32,
+        "ping_min_ms": 6.22,
+        "jitter_ms": 1.43,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T105500-0f7f",
+        "open_test_uuid": "Odemo-20261113T105500-0f7f",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T105500-0f7f",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 59.5,
+        "cpu_max_core_pct": 99.7
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 1.42,
+          "wan_up_mbps": 0.8,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 1.41,
+          "other_up_mbps": 0.79,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        },
+        "during": {
+          "wan_dw_mbps": 413.48,
+          "wan_up_mbps": 114.1,
+          "self_dw_mbps": 411.02,
+          "self_up_mbps": 113.85,
+          "other_dw_mbps": 2.46,
+          "other_up_mbps": 0.25,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        }
+      }
+    },
+    {
+      "id": "20261113T125502-0468",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "12:55",
+      "started_at": "2026-11-13T12:55:02+01:00",
+      "finished_at": "2026-11-13T12:55:58+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T12:55:02+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 386.7,
+        "upload_mbps": 107.33,
+        "ping_median_ms": 10.09,
+        "ping_min_ms": 8.57,
+        "jitter_ms": 1.57,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T125502-0468",
+        "open_test_uuid": "Odemo-20261113T125502-0468",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T125502-0468",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 38.0,
+        "cpu_max_core_pct": 79.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.74,
+          "wan_up_mbps": 0.72,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.73,
+          "other_up_mbps": 0.71,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 5
+        },
+        "during": {
+          "wan_dw_mbps": 389.58,
+          "wan_up_mbps": 109.15,
+          "self_dw_mbps": 386.7,
+          "self_up_mbps": 107.33,
+          "other_dw_mbps": 2.88,
+          "other_up_mbps": 1.83,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 6
+        }
+      }
+    },
+    {
+      "id": "20261113T145500-80fb",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "14:55",
+      "started_at": "2026-11-13T14:55:00+01:00",
+      "finished_at": "2026-11-13T14:56:05+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T14:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 367.81,
+        "upload_mbps": 99.64,
+        "ping_median_ms": 8.71,
+        "ping_min_ms": 7.4,
+        "jitter_ms": 1.31,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T145500-80fb",
+        "open_test_uuid": "Odemo-20261113T145500-80fb",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T145500-80fb",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 41.1,
+        "cpu_max_core_pct": 87.2
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 19,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.02,
+          "wan_up_mbps": 1.89,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.01,
+          "other_up_mbps": 1.88,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 369.65,
+          "wan_up_mbps": 100.84,
+          "self_dw_mbps": 367.81,
+          "self_up_mbps": 99.64,
+          "other_dw_mbps": 1.84,
+          "other_up_mbps": 1.2,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    },
+    {
+      "id": "20261113T165501-d27c",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "16:55",
+      "started_at": "2026-11-13T16:55:01+01:00",
+      "finished_at": "2026-11-13T16:56:11+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T16:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 432.32,
+        "upload_mbps": 114.26,
+        "ping_median_ms": 8.47,
+        "ping_min_ms": 7.2,
+        "jitter_ms": 1.64,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T165501-d27c",
+        "open_test_uuid": "Odemo-20261113T165501-d27c",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T165501-d27c",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 53.2,
+        "cpu_max_core_pct": 71.5
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 15,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 7.83,
+          "wan_up_mbps": 1.39,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 7.82,
+          "other_up_mbps": 1.38,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 4
+        },
+        "during": {
+          "wan_dw_mbps": 433.89,
+          "wan_up_mbps": 115.52,
+          "self_dw_mbps": 432.32,
+          "self_up_mbps": 114.26,
+          "other_dw_mbps": 1.57,
+          "other_up_mbps": 1.26,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261113T185501-0b2f",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "18:55",
+      "started_at": "2026-11-13T18:55:01+01:00",
+      "finished_at": "2026-11-13T18:55:59+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T18:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 288.68,
+        "upload_mbps": 117.37,
+        "ping_median_ms": 15.65,
+        "ping_min_ms": 13.3,
+        "jitter_ms": 0.61,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T185501-0b2f",
+        "open_test_uuid": "Odemo-20261113T185501-0b2f",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T185501-0b2f",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 44.2,
+        "cpu_max_core_pct": 95.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 6.5,
+          "wan_up_mbps": 0.52,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 6.49,
+          "other_up_mbps": 0.51,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 6
+        },
+        "during": {
+          "wan_dw_mbps": 293.87,
+          "wan_up_mbps": 119.16,
+          "self_dw_mbps": 288.68,
+          "self_up_mbps": 117.37,
+          "other_dw_mbps": 5.19,
+          "other_up_mbps": 1.79,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 8
+        }
+      }
+    },
+    {
+      "id": "20261113T205501-835b",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "20:55",
+      "started_at": "2026-11-13T20:55:01+01:00",
+      "finished_at": "2026-11-13T20:55:54+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T20:55:01+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 345.68,
+        "upload_mbps": 107.78,
+        "ping_median_ms": 10.28,
+        "ping_min_ms": 8.74,
+        "jitter_ms": 0.49,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T205501-835b",
+        "open_test_uuid": "Odemo-20261113T205501-835b",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T205501-835b",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 40.0,
+        "cpu_max_core_pct": 92.4
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 26,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 3.17,
+          "wan_up_mbps": 1.76,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 3.16,
+          "other_up_mbps": 1.75,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 350.98,
+          "wan_up_mbps": 109.37,
+          "self_dw_mbps": 345.68,
+          "self_up_mbps": 107.78,
+          "other_dw_mbps": 5.3,
+          "other_up_mbps": 1.59,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 3
+        }
+      }
+    },
+    {
+      "id": "20261113T225500-02d1",
+      "trigger": "scheduled",
+      "slot_date": "2026-11-13",
+      "slot_time": "22:55",
+      "started_at": "2026-11-13T22:55:00+01:00",
+      "finished_at": "2026-11-13T22:55:57+01:00",
+      "status": "ok",
+      "attempts": [
+        {
+          "started_at": "2026-11-13T22:55:00+01:00",
+          "error": null,
+          "screenshot": null
+        }
+      ],
+      "result": {
+        "download_mbps": 359.69,
+        "upload_mbps": 106.26,
+        "ping_median_ms": 15.19,
+        "ping_min_ms": 12.91,
+        "jitter_ms": 0.73,
+        "loss_pct": 0.0,
+        "server": "CZ.NIC Praha",
+        "client_ip": "203.0.113.17",
+        "provider": "Demo ISP s.r.o.",
+        "test_uuid": "demo-20261113T225500-02d1",
+        "open_test_uuid": "Odemo-20261113T225500-02d1",
+        "result_url": "https://nettest.ctu.gov.cz/cs/Opentest?Odemo-20261113T225500-02d1",
+        "source": "result_request"
+      },
+      "env": {
+        "browser_version": "Chromium 140.0.7339.16",
+        "user_agent": "Mozilla/5.0 (X11; Linux aarch64) HeadlessChrome/140.0.7339.16",
+        "cpu_avg_pct": 38.0,
+        "cpu_max_core_pct": 79.1
+      },
+      "network": {
+        "ok": true,
+        "error": null,
+        "gateway": {
+          "id": "gw-demo",
+          "name": "UDR7",
+          "model": "UDR7"
+        },
+        "clients_total": 25,
+        "heartbeat_s": 10.0,
+        "baseline": {
+          "wan_dw_mbps": 2.66,
+          "wan_up_mbps": 1.58,
+          "self_dw_mbps": 0.01,
+          "self_up_mbps": 0.01,
+          "other_dw_mbps": 2.65,
+          "other_up_mbps": 1.57,
+          "coverage": 0.95,
+          "low_confidence": false,
+          "samples": 7
+        },
+        "during": {
+          "wan_dw_mbps": 361.38,
+          "wan_up_mbps": 107.08,
+          "self_dw_mbps": 359.69,
+          "self_up_mbps": 106.26,
+          "other_dw_mbps": 1.7,
+          "other_up_mbps": 0.82,
+          "coverage": 0.99,
+          "low_confidence": false,
+          "samples": 7
+        }
+      }
+    }
+  ]
+}
