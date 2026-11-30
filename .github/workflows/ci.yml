@@ -31,6 +31,6 @@ jobs:
     name: Docker image builds
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Build the runtime image
         run: docker build --target runtime --build-arg APP_VERSION=ci -t tsi-speedtest:ci app/
